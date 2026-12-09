@@ -36,5 +36,8 @@
     <ClCompile Include="seminar9.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="seminar10.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
